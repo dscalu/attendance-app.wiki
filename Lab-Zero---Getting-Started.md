@@ -33,7 +33,7 @@ ng installs the necessary Angular npm packages and other dependencies.
 It also creates the following workspace and starter project files:
 
 A new workspace, with a root folder named attendanceapp
-An initial skeleton app project, also called attendanceapp (in the src subfolder)
+An initial skeleton app project, also called *app* (in the src subfolder)
 An end-to-end test project (in the e2e subfolder)
 
 Related configuration files
@@ -42,7 +42,7 @@ The initial app project contains a simple Welcome app, ready to run.
 ## Step 3: Serve the application
 Angular includes a server so that you can easily build and serve your app locally.
 
-Go to the workspace folder (my-app).
+Go to the workspace folder attendanceapp.
 
 Launch the server by using the CLI command ng serve, with the --open option.
 
