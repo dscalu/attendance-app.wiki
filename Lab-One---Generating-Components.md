@@ -3,8 +3,6 @@
  - Understand how to create components and services
 
 ## Step 1 creating a folder structure for the project
-attendanceapp > src
-
      
      |-- src 
          |-- app
@@ -45,4 +43,12 @@ ng generate component homepage
 ```
 ```
 ng generate component notFound
+```
+
+## Step 3 Remove boilerplate code
+Sidenote: In computer programming, boilerplate code refers to sections of code that have to be included in many places with little or no alteration. 
+
+Remove the template code in the app.component.html
+```
+<router-outlet></router-outlet>
 ```
