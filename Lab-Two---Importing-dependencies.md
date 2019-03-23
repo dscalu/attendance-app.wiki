@@ -35,6 +35,7 @@ FormsModule
 ```
 
 ## Import external modules
+https://www.npmjs.com/package/angularx-qrcode
 ```
 npm install angularx-qrcode --save
 ```
