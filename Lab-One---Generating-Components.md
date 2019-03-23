@@ -49,6 +49,7 @@ ng generate component notFound
 Sidenote: In computer programming, boilerplate code refers to sections of code that have to be included in many places with little or no alteration. 
 
 Remove the template code in the app.component.html
+Add this line of code
 ```
 <router-outlet></router-outlet>
 ```
