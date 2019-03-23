@@ -1,4 +1,3 @@
-# Project overview
 Over the course of web development series, we will build an attendance application. 
 
 The web application will display a unique QR code for attendees to scan and display a list of attendants.
